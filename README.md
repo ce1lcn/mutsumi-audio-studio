@@ -109,3 +109,14 @@ npm run release    # 生成图标 → 类型检查 → 清理构建 → 打包 N
 ## License
 
 [MIT](LICENSE)
+
+## English Summary
+
+**Mutsumi Audio Studio** is a local Windows desktop audio workstation built with Electron 35, React 19, and TypeScript 5.8. It connects your existing local GPT-SoVITS, RVC/UVR, and FFmpeg environments into a unified workflow covering:
+
+- **Text-to-Speech (GPT-SoVITS)**: Role/voice profile management (separate GPT `.ckpt`, SoVITS `.pth`, reference audio & transcript), Chinese / Japanese / English synthesis, full text-splitting controls (`cut0`–`cut5`), and built-in audio preview.
+- **Voice Conversion & Cover Pipeline (RVC + UVR + FFmpeg)**: One-click cover mixing, vocal/instrumental separation, standalone voice conversion, and remixing with WAV / FLAC / MP3 export.
+- **Real-Time Voice Changer (RVC)**: Low-latency microphone input → RVC inference → headphone or virtual audio cable output across WASAPI / DirectSound / MME / WDM-KS endpoints, with optional recording.
+- **Unified Job Queue & Library**: Serialized GPU job scheduling, persistent job/artifact history, and local audio playback.
+
+> **Note:** No model weights, reference audio, or Python virtual environments are bundled in this repository—bring your own local GPT-SoVITS and RVC setups. Code is licensed under [MIT](LICENSE); unofficial fan-art UI assets are excluded from MIT and are for personal, non-commercial use only.

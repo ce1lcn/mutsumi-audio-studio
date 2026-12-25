@@ -1,6 +1,6 @@
 {
   "name": "mutsumi-audio-studio",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "author": "ce1lcn",
   "description": "睦音工坊：本地 GPT-SoVITS 配音、RVC 翻唱与实时变声工作站",
   "main": "out/main/main.js",
