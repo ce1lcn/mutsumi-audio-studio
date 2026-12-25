@@ -1,0 +1,53 @@
+# --- 依赖与构建产物 ---
+node_modules/
+out/
+dist/
+artifacts/
+
+# --- 运行与调试留痕 ---
+.vite-logs/
+*.log
+profile/
+
+# --- Python worker 缓存 ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- 凭据与本地环境 ---
+.env
+.env.*
+*.key
+*.pem
+local.properties
+venv/
+.venv/
+
+# --- 模型权重（各格式）---
+*.pth
+*.ckpt
+*.index
+*.pt
+*.onnx
+*.safetensors
+*.bin
+models/
+
+# --- 音频素材 ---
+*.wav
+*.flac
+*.mp3
+
+# --- AI 协作与备份记录 ---
+.codex-backups/
+.superpowers/
+docs/superpowers/
+backup.zip
+*.bak
+
+# --- 编辑器 / 系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
